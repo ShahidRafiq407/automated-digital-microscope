@@ -22,6 +22,10 @@ flowchart TD
 - Mechanical simulation explored the planned stage motions and clearances.
 - The native Fusion assembly is at the development-checkpoint stage. Physical assembly and fit checks are planned.
 
+## Pin assignments
+
+Pin allocation is pending in the available project records.
+
 ## Setup and verification
 
 1. Open the saved Fusion 360 assembly to examine the frame, XYZ stages, and optical head.
@@ -32,3 +36,38 @@ flowchart TD
 
 - Source revision: MICROSCOPE-LATEST.f3d, SHA-256 prefix 9c307fe944b9, with design_inspection.json 9bb9cf613258.
 - The source is a mechanical CAD development checkpoint. No verified assembled electrical system or hardware pin assignment is documented.
+
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| Base frame | Supports the stage and optical assembly | Modeled assembly. |
+| X/Y guide stages | Position the specimen under the optical head | Modeled linear-motion hardware. |
+| Z guide stage | Moves the optical carrier on its vertical axis | Modeled linear-motion hardware. |
+| Optical-head carrier | Supports the planned lens and camera interface | Mechanical CAD item. Final electronics and pin assignments remain pending. |
+| Specimen tray | Positions the specimen under the imaging area | Earlier FreeCAD revision includes a parametric tray module. |
+
+## Release notes
+
+- The Fusion design and simulation are development work. The earlier FreeCAD source revision is separate from the latest Fusion checkpoint.
+- The uploaded FreeCAD R2 scripts preserve an earlier parametric development revision. Open them with FreeCAD's Python modules available. The latest Fusion checkpoint is represented by the CAD preview.
+
+## Source files
+
+- [source/cad/r2/assembly.py](source/cad/r2/assembly.py)
+- [source/cad/r2/drives.py](source/cad/r2/drives.py)
+- [source/cad/r2/feet.py](source/cad/r2/feet.py)
+- [source/cad/r2/frame.py](source/cad/r2/frame.py)
+- [source/cad/r2/head.py](source/cad/r2/head.py)
+- [source/cad/r2/illumination.py](source/cad/r2/illumination.py)
+- [source/cad/r2/limits.py](source/cad/r2/limits.py)
+- [source/cad/r2/tray.py](source/cad/r2/tray.py)
+- [source/cad/r2/xy_guides.py](source/cad/r2/xy_guides.py)
+
+## Project images
+
+![Fusion 360 development checkpoint showing the base, guide stages, and optical head.](assets/docs/fusion-assembly.webp)
+*Fusion 360 development checkpoint showing the base, guide stages, and optical head.*
+
+![CAD view from the microscope stage-motion simulation.](assets/docs/stage-simulation.webp)
+*CAD view from the microscope stage-motion simulation.*
