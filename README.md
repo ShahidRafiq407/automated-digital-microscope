@@ -2,6 +2,8 @@
 
 A Fusion 360 design for a digital microscope with automated imaging, image analysis, and zoom. The mechanical model includes the frame, XYZ guide stages, and optical head.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Automated Digital Microscope guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/automated-digital-microscope/).
+
 ![Fusion 360 model of the microscope frame, guide stages, and optical head](assets/project.webp)
 
 **Stage** · CAD and simulation
@@ -71,3 +73,7 @@ Pin allocation is pending in the available project records.
 
 ![CAD view from the microscope stage-motion simulation.](assets/docs/stage-simulation.webp)
 *CAD view from the microscope stage-motion simulation.*
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
